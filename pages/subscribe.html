@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="/favicon/favicon_black.ico"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="/styles/subscribe.css" />
+    <title>Inscrever-se - Spotify</title>
+  </head>
+  <body>
+    <section>
+      <div class="header">
+        <img
+          class="spotify_logo"
+          src="/images/spotify_white.png"
+          alt="Logo do Spotify Branco"
+        />
+        <h1>Se inscreva e</h1>
+        <h1>comece a curtir</h1>
+      </div>
+      <form action="/login" method="POST">
+        <div class="input-group">
+          <label for="username">Endereço de e-mail</label>
+          <input id="username" type="text" placeholder="nome@dominio.com" />
+          <a href="subscribe-number.html">Usar número de telefone.</a>
+        </div>
+        <button>Avançar</button>
+      </form>
+      <div class="login">
+        <div class="separator">
+          <hr />
+          <span>ou</span>
+          <hr />
+        </div>
+        <div class="buttons">
+          <button type="button" class="button_login google">
+            <img
+              class="icon_login"
+              src="/images/google.png"
+              alt="Logo da Google"
+            />
+            <p>Inscrever-se com o Google</p>
+          </button>
+          <button type="button" class="button_login facebook">
+            <img
+              class="icon_login"
+              src="/images/facebook.png"
+              alt="Logo do Facebook"
+            />
+            <p>Inscrever-se com o Facebook</p>
+          </button>
+          <button type="button" class="button_login apple">
+            <img
+              class="icon_login"
+              src="/images/apple.png"
+              alt="Logo da Apple"
+            />
+            <p>Criar conta com a Apple</p>
+          </button>
+        </div>
+        <div class="underline-bottom"></div>
+      </div>
+      <div class="com-conta">
+        <p>Já tem uma conta?</p>
+        <a href="login.html">Faça login aqui</a>.
+      </div>
+    </section>
+    <footer>
+      <p>This site is protected by reCAPTCHA and the Google</p>
+      <p>
+        <a
+          href="https://policies.google.com/privacy"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Privacy Policy</a
+        >
+        and
+        <a
+          href="https://policies.google.com/terms"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Terms of Service</a
+        >
+        apply.
+      </p>
+    </footer>
+  </body>
+</html>

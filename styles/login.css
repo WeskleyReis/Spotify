@@ -1,0 +1,314 @@
+@font-face {
+  font-family: 'SpotifyMixUI-Bold';
+  src: url('../fonts/SpotifyMixUI-Bold.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SpotifyMixUI-Regular';
+  src: url('../fonts/SpotifyMixUI-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-image: linear-gradient(to top, rgb(0, 0, 0) 7%, rgb(43, 43, 43));
+    color: white;
+    font-family: 'SpotifyMixUI-Regular', sans-serif;
+    padding: 0 32px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section {
+    background-color: rgb(18, 18, 18);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 734px;
+    box-sizing: border-box;
+
+    margin: 32px 0;
+    padding: 30px;
+    border-radius: 7px;
+}
+
+.login {
+    margin-bottom: 32px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.spotify_logo {
+    width: 37px;
+}
+
+.header h1 {
+    font-family: 'SpotifyMixUI-Bold', sans-serif;
+    font-size: 32px;
+    margin: 7px;
+}
+
+.button_login {
+    cursor: pointer;
+    background-color: rgb(18, 18, 18);
+    width: 100%;
+    max-width: 324px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    border: 1px solid gray;
+    border-radius: 40px;
+
+    color: rgba(255, 255, 255, 0.9);
+    font-family: 'SpotifyMixUI-Bold', sans-serif;
+
+    padding: 7px 31px;
+    margin-bottom: 8px;
+
+    transition: outline 0.2s ease-in-out;
+}
+
+.button_login:hover {
+    border: 1px solid white;
+}
+
+.button_login:active {
+    opacity: 80%;
+    border: 1px solid gray;
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+.button_login:focus {
+    border: 1px solid gray;
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+.icon_login {
+    width: 24px;
+}
+
+.facebook .icon_login {
+    width: 26px;
+}
+
+.button_login p {
+    font-size: 16px;
+    flex: 1;
+    margin: 5px 0;
+}
+
+.telefone a {
+    font-size: 16px;
+    margin: 0;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+form {
+    border-top: 1px solid rgb(41, 41, 41);
+    width: 100%;
+    max-width: 535px;
+    padding-top: 32px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+    width: 100%;
+    max-width: 324px;
+    box-sizing: border-box;
+}
+
+.input-group label {
+    font-family: 'SpotifyMixUI-Bold', sans-serif;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    background-color: rgb(18, 18, 18);
+    border: 1px solid gray;
+    color: white;
+    border-radius: 4px;
+    padding: 12px;
+
+    font-family: 'SpotifyMixUI-Regular', sans-serif;
+    font-size: 16px;
+}
+
+::placeholder {
+    color: rgb(185, 185, 185);
+}
+
+.input-group input:focus {
+    outline: 3px solid white;
+    outline-offset: -4px;
+}
+
+form button {
+    cursor: pointer;
+    width: 100%;
+    max-width: 324px;
+    box-sizing: border-box;
+    background-color: rgb(30, 215, 96);
+    color: black;
+    font-family: 'SpotifyMixUI-Bold', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 6px;
+    padding: 13px;
+    border: none;
+    border-radius: 50px;
+}
+
+form button:hover {
+    transform: scale(1.05);
+    background-color: rgb(54, 238, 118);
+}
+
+form button:active {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+.sem-conta {
+    margin-top: 32px;
+    margin-bottom: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form p {
+    margin: 0;
+    padding-top: 5px;
+    font-size: 16px;
+    color: rgb(185, 185, 185);
+}
+
+form a {
+    color: white;
+    font-size: 24px;
+}
+
+form a:hover {
+    color: rgb(30, 215, 96);
+}
+
+form span {
+    font-size: 16px;
+    margin-left: 8px;
+}
+
+footer {
+    padding: 32px;
+    background-color: rgb(18, 18, 18);
+
+    color: rgb(185, 185, 185);
+    font-size: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: rgb(185, 185, 185);
+}
+
+@media (max-width: 767px) {
+    body {
+        background-image: linear-gradient(rgb(18, 18, 18));
+    }
+
+    section {
+    margin: 25px;
+    padding: 28px 0px;
+    }
+
+    .login {
+        width: 100%;
+    }
+
+    .spotify_logo {
+    width: 25px;
+    }
+
+    .button_login {
+        width: 100%;
+        max-width: 700px;
+        padding: 7px 23px;
+    }
+
+    .telefone {
+        padding: 12px 23px;
+    }
+
+    form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .input-group {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .input-group label {
+        font-size: 13px;
+    }
+
+    form button {
+        width: 100%;
+        max-width: 700px;
+    }
+
+    .sem-conta {
+        flex-direction: column;
+        margin-top: 34px;
+    }
+
+    footer {
+        font-size: 11px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer {
+        margin: 0 35px;
+    }
+}

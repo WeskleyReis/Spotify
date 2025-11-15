@@ -1,0 +1,149 @@
+@font-face {
+  font-family: 'SpotifyMixUI-Bold';
+  src: url('/fonts/SpotifyMixUI-Bold.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SpotifyMixUI-Regular';
+  src: url('/fonts/SpotifyMixUI-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+    background-color: rgb(18, 18, 18);
+    color: white;
+    font-family: 'SpotifyMixUI-Regular', sans-serif;
+
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 734px;
+    margin: 24px;
+}
+
+.container-number {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    
+    width: 100%;
+}
+
+.number {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 32px;
+
+    width: 100%;
+}
+
+.number select {
+    background-color: rgb(18, 18, 18);
+    border: none;
+    outline: none;
+    box-shadow: inset 0 0 0 1px rgb(124, 124, 124);
+    box-sizing: border-box;
+    color: white;
+    border-radius: 4px;
+    padding: 15.5px 12px;
+
+    font-family: 'SpotifyMixUI-Regular', sans-serif;
+    font-size: 16px;
+
+    flex: 1.05;
+
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    background-image: url(/images/dropdown-arrow-svgrepo-com.svg);
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 24px;
+}
+
+.number select:hover {
+    box-shadow: inset 0 0 0 1px rgb(255, 255, 255);
+}
+
+.number select:focus {
+    box-shadow: inset 0 0 0 1.5px rgb(255, 255, 255);
+}
+
+.number input {
+    background-color: rgb(18, 18, 18);
+    border: none;
+    outline: none;
+    box-shadow: inset 0 0 0 1px rgb(124, 124, 124);
+    box-sizing: border-box;
+    color: white;
+    border-radius: 4px;
+    padding: 12px;
+
+    font-family: 'SpotifyMixUI-Regular', sans-serif;
+    font-size: 16px;
+
+    flex: 3.45;
+}
+
+.number input:hover {
+    box-shadow: inset 0 0 0 1px rgb(255, 255, 255);
+}
+
+.number input:focus {
+    box-shadow: inset 0 0 0 1.5px rgb(255, 255, 255);
+}
+
+::placeholder {
+    color: rgb(185, 185, 185);
+}
+
+.button {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+}
+
+.phone-number-button {
+    cursor: pointer;
+    box-sizing: border-box;
+    background-color: rgb(30, 215, 96);
+    color: black;
+    font-family: 'SpotifyMixUI-Bold', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1.7px;
+    margin-top: 16px;
+    padding: 13px 32px;
+    border: none;
+    border-radius: 50px;
+}
+
+.phone-number-button:hover {
+    transform: scale(1.05);
+    background-color: rgb(54, 238, 118);
+}
+
+.phone-number-button:active {
+    transform: scale(1);
+    background-color: rgb(26, 188, 84);
+}
+
+@media (max-width: 767px) {
+    .phone-number-button {
+        width: 100%;
+    }
+}

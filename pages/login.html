@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../favicon/favicon_black.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../styles/login.css">
+    <title>Login - Spotify</title>
+</head>
+<body>
+    <div class="container">
+        <section>
+            <div class="login">
+                <div class="header">
+                    <img class="spotify_logo" src="../images/spotify_white.png" alt="Logo do Spotify Branco">
+                    <h1>Entrar no Spotify</h1>
+                </div>
+                <button type="button" class="button_login google">
+                    <img class="icon_login" src="../images/google.png" alt="Logo da Google">
+                    <p>Continuar com o Google</p>
+                </button>
+                <button type="button" class="button_login facebook">
+                    <img class="icon_login" src="../images/facebook.png" alt="Logo do Facebook">
+                    <p>Continuar com o Facebook</p>
+                </button>
+                <button type="button" class="button_login apple">
+                    <img class="icon_login" src="../images/apple.png" alt="Logo da Apple">
+                    <p>Continuar com a Apple</p>
+                </button>
+                <button type="button" class="button_login telefone">
+                    <a href="login-number.html">Continuar com um número de telefone</a>
+                </button>
+            </div>
+            <form action="/login" method="POST">
+                <div class="input-group">
+                    <label for="username">E-mail ou nome de usuário</label>
+                    <input id="username" type="text" placeholder="E-mail ou nome de usuário">
+                </div>
+                <button type="submit">Continuar</button>
+                <div class="sem-conta">
+                    <p>Não tem uma conta?</p><a href="subscribe.html"><span>Inscrever-se no Spotify</span></a>
+                </div>
+            </form>
+        </section>
+        <footer>
+            <div class="footer">
+                <p>Este site é protegido pelo reCAPTCHA e está sujeito à <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade</a> e aos <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Termos de Serviço</a> do Google.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
